@@ -3,7 +3,7 @@ defined('WP_UNINSTALL_PLUGIN') || exit;
 
 delete_option('wp2_weer_options');
 
-// Alleen de eigen transients verwijderen, ook als een objectcache actief is.
+// Alleen eigen databasetransients verwijderen. Externe objectcaches verlopen via hun TTL.
 global $wpdb;
 $prefix = '_transient_wp2_weer_';
 $names = $wpdb->get_col($wpdb->prepare(
