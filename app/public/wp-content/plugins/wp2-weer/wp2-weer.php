@@ -19,6 +19,7 @@ define('WP2_WEER_VERSION', '1.0.0');
 define('WP2_WEER_FILE', __FILE__);
 
 require_once __DIR__ . '/includes/settings.php';
+require_once __DIR__ . '/includes/api.php';
 
 // Instellingen blijven bij deactiveren bewaard; verwijderen ruimt ze op.
 register_activation_hook(__FILE__, 'wp2_weer_activate');
