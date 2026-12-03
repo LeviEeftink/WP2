@@ -27,7 +27,11 @@ Datum: 3 december 2026. Auteursnaam in de plug-in: Levi Eeftink.
 - Gesimuleerde controles: time-out, serverfout, API-limiet, ongeldige JSON, onbekende plaats,
   ontbrekende gegevens, cache, attributen en veilige HTML-uitvoer.
 - Demopagina antwoordt met HTTP 200, drie weerblokken en geen API-foutmelding.
-- ZIP-installatiecontrole: wordt bij het bouwen van de definitieve oplevering vastgelegd.
+- De definitieve ZIP via de echte WordPress-installer geïnstalleerd en geactiveerd.
+  Daarna alle 40 controles opnieuw geslaagd; de geïnstalleerde bestanden zijn gelijk aan de Git-bronnen.
+- GitHub-repository staat openbaar en alle commits zijn gepusht; de code is zonder uitnodiging te bekijken.
+
+ZIP SHA-256: `C6BB8EFED4ABB37FB7D12D8D68AA6E73D9658403CEFBF16F24948A4C6DD7911C`.
 
 Omgeving: WordPress 7.1.5, PHP 8.2.29 in Local, standaard Twenty Twenty-Five-thema.
 Andere WordPress-/PHP-versies en Multisite zijn niet runtime getest.
@@ -40,7 +44,7 @@ kon worden. Desktop- en mobiele weergave zijn daarom nog niet visueel bevestigd.
 
 - Neem de demonstratievideo op met je eigen toelichting; gebruik `demonstratie.md`.
 - Oefen de code-uitleg en wijzigingen voor het interview.
-- Controleer toegang voor de beoordelaar tot Git en de video.
+- Geef de beoordelaar de openbare Git-link en een toegankelijke videolink.
 
 De code is met AI-ondersteuning opgebouwd. De casus beschrijft eisen voor eigen begrip
 en verantwoording. Het eindcijfer en het interview zijn niet door deze technische tests vastgesteld.
