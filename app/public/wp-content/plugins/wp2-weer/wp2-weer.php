@@ -20,6 +20,7 @@ define('WP2_WEER_FILE', __FILE__);
 
 require_once __DIR__ . '/includes/settings.php';
 require_once __DIR__ . '/includes/api.php';
+require_once __DIR__ . '/includes/shortcodes.php';
 
 // Instellingen blijven bij deactiveren bewaard; verwijderen ruimt ze op.
 register_activation_hook(__FILE__, 'wp2_weer_activate');
