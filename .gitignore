@@ -1,0 +1,15 @@
+/conf/
+/logs/
+/app/*
+!/app/public/
+/app/public/*
+!/app/public/wp-content/
+/app/public/wp-content/*
+!/app/public/wp-content/plugins/
+/app/public/wp-content/plugins/*
+!/app/public/wp-content/plugins/wp2-weer/
+/tmp/
+/oplevering/*.zip
+*.log
+.DS_Store
+Thumbs.db
