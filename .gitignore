@@ -9,7 +9,6 @@
 /app/public/wp-content/plugins/*
 !/app/public/wp-content/plugins/wp2-weer/
 /tmp/
-/oplevering/*.zip
 *.log
 .DS_Store
 Thumbs.db
